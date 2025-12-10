@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Kevin Asprec | DevOps Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569; 
+        }
+
+        /* Timeline Connector */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 20px;
+            width: 2px;
+            background: #334155;
+            z-index: 0;
+        }
+        @media (min-width: 768px) {
+            .timeline-line::before {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        azure: '#007FFF',
+                        devops: '#5C2D91',
+                        darkbg: '#0f172a',
+                        cardbg: '#1e293b'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-darkbg text-slate-300 antialiased selection:bg-azure selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-darkbg/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-white tracking-tighter">JKA<span class="text-azure">.</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-sm font-medium hover:text-azure transition-colors">About</a>
+                    <a href="#skills" class="text-sm font-medium hover:text-azure transition-colors">Skills</a>
+                    <a href="#experience" class="text-sm font-medium hover:text-azure transition-colors">Experience</a>
+                    <a href="#projects" class="text-sm font-medium hover:text-azure transition-colors">Projects</a>
+                </div>
+                <a href="#contact" class="px-4 py-2 rounded-md bg-azure text-white text-sm font-semibold hover:bg-blue-600 transition-all shadow-[0_0_15px_rgba(0,127,255,0.3)]">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Background Decor -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+            <div class="absolute top-[-10%] right-[-5%] w-96 h-96 bg-azure/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-[-10%] left-[-5%] w-96 h-96 bg-devops/10 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            
+            <!-- Profile Image -->
+            <div class="mb-8 flex justify-center relative z-10">
+                <div class="w-48 h-48 rounded-full p-1 bg-gradient-to-tr from-azure to-purple-500 shadow-2xl shadow-azure/20">
+                    <img src="https://image2url.com/images/1765375108927-e2368a2f-9b9f-4b53-9448-f34238099cfd.png" 
+                         alt="John Kevin Asprec" 
+                         class="w-full h-full rounded-full object-cover object-[50%_20%] border-4 border-darkbg"
+                         onerror="this.src='https://ui-avatars.com/api/?name=John+Kevin+Asprec&background=0D8ABC&color=fff&size=200'">
+                </div>
+            </div>
+
+            <h2 class="text-azure font-semibold tracking-wide uppercase text-sm mb-4">Hello, I'm John Kevin Asprec</h2>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tight">
+                DevOps Engineer <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-azure to-purple-400">Former Lead Developer</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-slate-400">
+                Bridging the gap between code and infrastructure. I specialize in the Microsoft Azure ecosystem, .NET development, and modernizing workflows with Docker & Automation.
+            </p>
+            <div class="mt-10 flex justify-center gap-4">
+                <a href="https://www.linkedin.com/in/juankibin" target="_blank" class="flex items-center gap-2 px-6 py-3 rounded-lg bg-cardbg border border-slate-700 hover:border-azure hover:text-azure transition-all">
+                    <i class="fab fa-linkedin text-xl"></i> <span>LinkedIn</span>
+                </a>
+                <a href="mailto:johnkevin.asprec@gmail.com" class="flex items-center gap-2 px-6 py-3 rounded-lg bg-cardbg border border-slate-700 hover:border-azure hover:text-azure transition-all">
+                    <i class="fas fa-envelope text-xl"></i> <span>Email</span>
+                </a>
+                <a href="#" onclick="alert('Link to Github would go here')" class="flex items-center gap-2 px-6 py-3 rounded-lg bg-cardbg border border-slate-700 hover:border-azure hover:text-azure transition-all">
+                    <i class="fab fa-github text-xl"></i> <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white">Technical Arsenal</h2>
+                <p class="mt-2 text-slate-400">A blend of Development implementation and Operational excellence.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cloud & DevOps -->
+                <div class="bg-cardbg p-6 rounded-xl border border-slate-800 hover:border-azure transition-all hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-azure/10 rounded-lg flex items-center justify-center mb-4 text-azure">
+                        <i class="fas fa-cloud text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-4">Cloud & DevOps</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Azure DevOps</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Azure Cloud</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">CI/CD</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Git/GitHub</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Cloud Security</span>
+                    </div>
+                </div>
+
+                <!-- Dev Stack -->
+                <div class="bg-cardbg p-6 rounded-xl border border-slate-800 hover:border-purple-500 transition-all hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-purple-500/10 rounded-lg flex items-center justify-center mb-4 text-purple-500">
+                        <i class="fas fa-code text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-4">Development Stack</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">C#</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">.NET Core</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">ASP.NET MVC</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Web API</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Entity Framework</span>
+                    </div>
+                </div>
+
+                <!-- Automation & DB -->
+                <div class="bg-cardbg p-6 rounded-xl border border-slate-800 hover:border-green-500 transition-all hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-green-500/10 rounded-lg flex items-center justify-center mb-4 text-green-500">
+                        <i class="fas fa-terminal text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-4">Scripting & DB</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">PowerShell</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Python</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">n8n</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Bash</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">MSSQL</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Liquibase</span>
+                    </div>
+                </div>
+
+                 <!-- Containerization -->
+                 <div class="bg-cardbg p-6 rounded-xl border border-slate-800 hover:border-blue-400 transition-all hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-blue-400/10 rounded-lg flex items-center justify-center mb-4 text-blue-400">
+                        <i class="fab fa-docker text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-4">Containerization</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Docker</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Linux Admin</span>
+                        <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300 border border-slate-700">Container Principles</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-darkbg relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white text-center mb-16">Professional Journey</h2>
+            
+            <div class="relative timeline-line space-y-12">
+                
+                <!-- Role 1 -->
+                <div class="relative pl-12 md:pl-0">
+                    <!-- Dot -->
+                    <div class="absolute left-[11px] md:left-1/2 md:-ml-[9px] top-0 w-5 h-5 rounded-full bg-azure border-4 border-darkbg z-10"></div>
+                    
+                    <div class="md:flex justify-between items-start w-full group">
+                        <!-- Left side (Date for Desktop) -->
+                        <div class="hidden md:block w-[45%] text-right pr-8 pt-1">
+                            <span class="text-azure font-mono font-semibold">Mar 2023 – Present</span>
+                            <div class="text-slate-400 text-sm">Remote</div>
+                        </div>
+
+                        <!-- Right side (Content) -->
+                        <div class="md:w-[45%] md:pl-8">
+                            <!-- Date for Mobile -->
+                            <div class="md:hidden text-azure font-mono text-sm mb-1">Mar 2023 – Present</div>
+                            
+                            <div class="bg-cardbg p-6 rounded-lg border border-slate-800 group-hover:border-azure transition-colors">
+                                <h3 class="text-xl font-bold text-white">DevOps Engineer</h3>
+                                <h4 class="text-lg text-slate-400 mb-4">iRely</h4>
+                                <ul class="list-disc list-outside ml-4 space-y-2 text-slate-300 text-sm">
+                                    <li>Architected robust CI/CD pipelines using <strong>Azure DevOps</strong> & <strong>GitHub</strong>.</li>
+                                    <li>Automated DB schema deployments via <strong>Liquibase</strong> & <strong>MSSQL</strong>.</li>
+                                    <li>Reduced manual work by automating workflows with <strong>n8n</strong>, <strong>Python</strong> & <strong>PowerShell</strong>.</li>
+                                    <li>Implemented <strong>Docker</strong> strategies for legacy app modernization.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="relative pl-12 md:pl-0">
+                    <div class="absolute left-[11px] md:left-1/2 md:-ml-[9px] top-0 w-5 h-5 rounded-full bg-slate-600 border-4 border-darkbg z-10"></div>
+                    
+                    <div class="md:flex justify-between items-start w-full group flex-row-reverse">
+                        <!-- Right side (Date for Desktop) -->
+                        <div class="hidden md:block w-[45%] text-left pl-8 pt-1">
+                            <span class="text-slate-400 font-mono font-semibold">Jul 2020 – Aug 2022</span>
+                        </div>
+
+                        <!-- Left side (Content) -->
+                        <div class="md:w-[45%] md:pr-8 md:text-right">
+                             <div class="md:hidden text-slate-400 font-mono text-sm mb-1">Jul 2020 – Aug 2022</div>
+                            
+                            <div class="bg-cardbg p-6 rounded-lg border border-slate-800 group-hover:border-white transition-colors text-left">
+                                <h3 class="text-xl font-bold text-white">Information Technology Associate</h3>
+                                <h4 class="text-lg text-slate-400 mb-4">Providers Multi-Purpose Cooperative</h4>
+                                <ul class="list-disc list-outside ml-4 space-y-2 text-slate-300 text-sm">
+                                    <li>Managed <strong>Azure DevOps</strong> & implemented Cloud Security policies.</li>
+                                    <li>Performed DB Administration and optimization on SQL Server.</li>
+                                    <li>Developed internal web apps using <strong>ASP.NET Core</strong>.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 3 -->
+                <div class="relative pl-12 md:pl-0">
+                    <div class="absolute left-[11px] md:left-1/2 md:-ml-[9px] top-0 w-5 h-5 rounded-full bg-slate-600 border-4 border-darkbg z-10"></div>
+                    <div class="md:flex justify-between items-start w-full group">
+                        <div class="hidden md:block w-[45%] text-right pr-8 pt-1">
+                            <span class="text-slate-400 font-mono font-semibold">Oct 2019 – Mar 2020</span>
+                        </div>
+                        <div class="md:w-[45%] md:pl-8">
+                             <div class="md:hidden text-slate-400 font-mono text-sm mb-1">Oct 2019 – Mar 2020</div>
+                            <div class="bg-cardbg p-6 rounded-lg border border-slate-800 group-hover:border-white transition-colors">
+                                <h3 class="text-xl font-bold text-white">Senior Software Engineer</h3>
+                                <h4 class="text-lg text-slate-400 mb-4">City Savings Bank</h4>
+                                <ul class="list-disc list-outside ml-4 space-y-2 text-slate-300 text-sm">
+                                    <li>Developed core banking modules using <strong>C#</strong> & <strong>.NET Framework</strong>.</li>
+                                    <li>Integrated RESTful Web Services for secure transactions.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 4 -->
+                <div class="relative pl-12 md:pl-0">
+                    <div class="absolute left-[11px] md:left-1/2 md:-ml-[9px] top-0 w-5 h-5 rounded-full bg-slate-600 border-4 border-darkbg z-10"></div>
+                    <div class="md:flex justify-between items-start w-full group flex-row-reverse">
+                        <div class="hidden md:block w-[45%] text-left pl-8 pt-1">
+                            <span class="text-slate-400 font-mono font-semibold">Oct 2014 – Oct 2019</span>
+                        </div>
+                        <div class="md:w-[45%] md:pr-8 md:text-right">
+                             <div class="md:hidden text-slate-400 font-mono text-sm mb-1">Oct 2014 – Oct 2019</div>
+                            <div class="bg-cardbg p-6 rounded-lg border border-slate-800 group-hover:border-white transition-colors text-left">
+                                <h3 class="text-xl font-bold text-white">Lead Software Developer</h3>
+                                <h4 class="text-lg text-slate-400 mb-4">Philippine Resources Savings Banking Corp</h4>
+                                <ul class="list-disc list-outside ml-4 space-y-2 text-slate-300 text-sm">
+                                    <li>Led SDLC for 5 years; managed critical banking apps & <strong>Temenos T24</strong> integrations.</li>
+                                    <li>Designed database architectures on <strong>MSSQL</strong>.</li>
+                                    <li>Mentored juniors on C#/.NET coding standards.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects & Certs Split -->
+    <section id="projects" class="py-20 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                
+                <!-- Projects -->
+                <div>
+                    <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                        <i class="fas fa-flask text-azure"></i> Featured Projects
+                    </h2>
+                    <div class="bg-cardbg p-6 rounded-xl border border-slate-800">
+                        <h3 class="text-xl font-bold text-white mb-2">Home Lab & Automation</h3>
+                        <span class="inline-block px-2 py-1 bg-azure/20 text-azure text-xs rounded mb-4">Self-Hosted</span>
+                        <p class="text-slate-400 mb-4">
+                            A personal infrastructure playground to test DevOps tools in a live environment.
+                        </p>
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-center gap-2 text-sm text-slate-300">
+                                <i class="fab fa-docker text-blue-400"></i> Containerized services (Pi-hole, Media Servers)
+                            </li>
+                            <li class="flex items-center gap-2 text-sm text-slate-300">
+                                <i class="fas fa-bolt text-yellow-400"></i> n8n workflows for backup automation
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Certifications & Education -->
+                <div>
+                    <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                        <i class="fas fa-graduation-cap text-purple-400"></i> Education & Certs
+                    </h2>
+                    
+                    <div class="space-y-6">
+                        <!-- Degree -->
+                        <div class="flex gap-4">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 shrink-0">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-semibold">BS in Information Technology</h4>
+                                <p class="text-slate-400 text-sm">Isabela State University | 2010 – 2014</p>
+                            </div>
+                        </div>
+
+                        <!-- Cert 1 -->
+                        <div class="flex gap-4">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 shrink-0">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-semibold">Agile PM & Scrum Master</h4>
+                                <p class="text-slate-400 text-sm">Project Management Institute PH | 2018</p>
+                            </div>
+                        </div>
+
+                         <!-- Cert 2 -->
+                         <div class="flex gap-4">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 shrink-0">
+                                <i class="fab fa-android"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-semibold">Advanced Android Training</h4>
+                                <p class="text-slate-400 text-sm">Fasttrack IT Academy | 2017</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-black py-12 border-t border-slate-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-2xl font-bold text-white mb-8">Let's Connect</h2>
+            <div class="flex flex-col md:flex-row justify-center gap-8 mb-12">
+                <a href="mailto:johnkevin.asprec@gmail.com" class="text-slate-400 hover:text-white transition-colors flex items-center justify-center gap-2">
+                    <i class="fas fa-envelope"></i> johnkevin.asprec@gmail.com
+                </a>
+                <a href="tel:+639493717414" class="text-slate-400 hover:text-white transition-colors flex items-center justify-center gap-2">
+                    <i class="fas fa-phone"></i> +63 949 371 7414
+                </a>
+                <a href="https://www.linkedin.com/in/juankibin" target="_blank" class="text-slate-400 hover:text-white transition-colors flex items-center justify-center gap-2">
+                    <i class="fab fa-linkedin"></i> linkedin.com/in/juankibin
+                </a>
+            </div>
+            <p class="text-slate-600 text-sm">
+                &copy; 2025 John Kevin Asprec. Built with Tailwind CSS.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
